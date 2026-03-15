@@ -1,0 +1,67 @@
+{
+  "testimonials": [
+    {
+      "name": "Fabian",
+      "origin": "Germany",
+      "rating": 5,
+      "date": "February 16, 2026",
+      "text": "Incredible experience! Our captain took the extra mile and we went out far off. We saw at least 12 dolphins swimming side by side and even swam with them. Highly recommend!"
+    },
+    {
+      "name": "Szymek",
+      "origin": "Germany",
+      "rating": 5,
+      "date": "January 29, 2026",
+      "text": "The dolphin snorkel tour was really nice. Our guide, Bagas, looked for good spots but didn't drive too close like some other captains. He only ended the tour once we saw enough."
+    },
+    {
+      "name": "Dajana",
+      "origin": "Australia",
+      "rating": 5,
+      "date": "December 10, 2025",
+      "text": "One of the best experiences in my life. Bagas was incredible and gave me the courage to jump in. The barrier reef was full of fishes. I will recommend this to all my friends."
+    },
+    {
+      "name": "Elaina",
+      "origin": "Germany",
+      "rating": 5,
+      "date": "November 14, 2025",
+      "text": "Amazing day. Our guide made the trip easy and enjoyable. Seeing dolphins at sunrise was beautiful and the snorkeling area had clear water with lots of colorful fish."
+    },
+    {
+      "name": "Carolina",
+      "origin": "Kazakhstan",
+      "rating": 5,
+      "date": "November 14, 2025",
+      "text": "Exceeded my expectations. Attentive guide, unforgettable sunrise with dolphins, and vibrant marine life while snorkeling. The whole experience felt smooth and safe."
+    },
+    {
+      "name": "Louisa",
+      "origin": "Finland",
+      "rating": 5,
+      "date": "November 14, 2025",
+      "text": "Fantastic tour. Our guide was incredibly friendly and patient. It was magical to see dolphins swimming freely. Well-organized and felt very personal."
+    },
+    {
+      "name": "Vivian F.",
+      "origin": "Verified Reviewer",
+      "rating": 5,
+      "date": "August 2, 2025",
+      "text": "Fantastic experience with Ketut swimming with dolphins. Great driver with good equipment who knew exactly where the dolphins were. Holding onto the handles next to the boat was fun!"
+    },
+    {
+      "name": "B W.",
+      "origin": "Verified Reviewer",
+      "rating": 5,
+      "date": "July 18, 2025",
+      "text": "A 'once in a lifetime' morning. Ketut and his team are very respectful of the dolphins and reef, not crowding like other tours. Beautiful snorkeling after the dolphins."
+    },
+    {
+      "name": "Jeremi B.",
+      "origin": "Verified Reviewer",
+      "rating": 5,
+      "date": "April 25, 2025",
+      "text": "The best guide ever, a real pro. He took us to a spot full of dolphins and we swam with them for 2 hours. He is very respectful of the animals and doesn't rush them."
+    }
+  ]
+}

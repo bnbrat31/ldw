@@ -1,0 +1,41 @@
+{
+  "brand": {
+    "name": "Lovina Dolphin Watching",
+    "logo": "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773588490/cropped-Putih-Sederhana-Furnitur-Rumah-Logo-80x80_faa2a3.png",
+    "contact": {
+      "whatsapp": "6287762718933",
+      "email": "info@lovinadolphinwatching.com",
+      "address": "Lovina Beach, Kalibukbuk, Bali"
+    }
+  },
+  "appearance": {
+    "theme": "ocean-sunset",
+    "main_font": "font-poppins",
+    "body_font": "font-roboto"
+  },
+  "homepage": {
+  "hero": {
+    "title": "Experience the Majestic Dawn of Lovina",
+    "subtitle": "Immerse yourself in a bespoke journey to witness the graceful dance of dolphins under the golden sunrise, curated with unparalleled hospitality.",
+    "cta_text": "Reserve Your Experience",
+    "bg_image": "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589366/Lovina-Dolphin_jjlu3b.png"
+  }
+},
+  
+  "siteName": "Lovina Dolphin Watching",
+  "hero": {
+    "title": "Explore the Beauty of Lovina",
+    "description": "Saksikan keajaiban lumba-lumba di laut utara Bali dengan pemandu lokal berpengalaman.",
+    "buttonText": "Pesan Sekarang"
+  },
+  
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/lovinadolphinwatching",
+    "instagram": "https://www.instagram.com/lovinadolphinwatching",
+    "twitter": "https://twitter.com/lovinadolphin"
+  },
+  "intro": {
+    "title": "Discover The North Bali Sea & Embark On An Experience With Us While Spotting Dolphins At Sea Tickets Start From",
+    "description": "Hello and welcome to Lovinadolphinwatching.com.You will find complete travel and tour facilities, as well as friendly and pleasant service, here. We run the dolphin attractions at Lovina Beach in northern Bali. We offer dolphin watching tours, swimming tours with dolphins, snorkeling tours in Lovina, and fishing tours."
+  }
+}

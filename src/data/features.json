@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Experienced Boat Captain",
+    "description": "Captain Ketut is experienced in exploring the Lovina sea since he was young. Very friendly and ready to serve you.",
+    "iconId": "anchor"
+  },
+  {
+    "id": 2,
+    "title": "Amazing Trip",
+    "description": "Spot dolphins in their natural habitat starting at 06:00 AM. A 2-3 hour journey that will leave you amazed.",
+    "iconId": "compass"
+  },
+  {
+    "id": 3,
+    "title": "Safe Sailing Boat",
+    "description": "Our boats are comfortable and fully equipped with safety gear, ensuring a worry-free vacation for your family.",
+    "iconId": "shield"
+  },
+  {
+    "id": 4,
+    "title": "Free Pick Up*",
+    "description": "Complimentary pickup service for guests staying within the Lovina area (approx. 1000 meters range).",
+    "iconId": "mapPin"
+  }
+]

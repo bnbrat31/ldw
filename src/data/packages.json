@@ -5,8 +5,14 @@
     "sharingPrice": 100000,
     "privatePrice": 150000,
     "duration": "2 Hours",
-    "included": ["Life Jacket"],
-   "images": ["https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589357/LDW-7_rr5tzd.png", "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589358/LDW-6_rmvuxm.png"]
+    "included": [
+      "Life Jacket",
+      "Mineral Water"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589357/LDW-7_rr5tzd.png",
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589358/LDW-6_rmvuxm.png"
+    ]
   },
   {
     "id": "swimming-with-dolphin",
@@ -14,8 +20,14 @@
     "sharingPrice": 200000,
     "privatePrice": 250000,
     "duration": "3 Hours",
-    "included": ["Life Jacket", "Equipment"],
-    "images": ["https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589367/LDW_se1pcd.png", "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589359/LDW-9_ivygci.png"]
+    "included": [
+      "Life Jacket",
+      "Equipment"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589367/LDW_se1pcd.png",
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589359/LDW-9_ivygci.png"
+    ]
   },
   {
     "id": "dolphin-snorkeling",
@@ -23,8 +35,13 @@
     "sharingPrice": 200000,
     "privatePrice": 250000,
     "duration": "3 Hours",
-    "included": ["Life Jacket"],
-    "images": ["https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589352/23_w4gon8.png", "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589356/LDW_1_zzp04y.png"]
+    "included": [
+      "Life Jacket"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589352/23_w4gon8.png",
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589356/LDW_1_zzp04y.png"
+    ]
   },
   {
     "id": "snorkeling-lovina",
@@ -32,8 +49,13 @@
     "sharingPrice": 100000,
     "privatePrice": 150000,
     "duration": "2 Hours",
-    "included": ["Life Jacket", "Equipment"],
-    "images": ["https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589356/LDW_1_zzp04y.png"]
+    "included": [
+      "Life Jacket",
+      "Equipment"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589356/LDW_1_zzp04y.png"
+    ]
   },
   {
     "id": "sunset-plankton",
@@ -41,8 +63,13 @@
     "sharingPrice": 200000,
     "privatePrice": 250000,
     "duration": "3 Hours",
-    "included": ["Life Jacket", "Equipment"],
-    "images": ["https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589357/plankton2_1_pb7c9l.jpg"]
+    "included": [
+      "Life Jacket",
+      "Equipment"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589357/plankton2_1_pb7c9l.jpg"
+    ]
   },
   {
     "id": "fishing-tour",
@@ -50,7 +77,13 @@
     "sharingPrice": 250000,
     "privatePrice": 300000,
     "duration": "3 Hours",
-    "included": ["Life Jacket", "Equipment"],
-    "images": ["https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589360/LDW-2_elggua.png"]
+    "included": [
+      "Life Jacket",
+      "Equipment"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589360/LDW-2_elggua.png"
+    ]
   }
+ 
 ]

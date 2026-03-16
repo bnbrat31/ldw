@@ -1,0 +1,106 @@
+{
+  "brand": {
+    "name": "Lovina Dolphin Watching",
+    "logo": "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773588490/cropped-Putih-Sederhana-Furnitur-Rumah-Logo-80x80_faa2a3.png",
+    "contact": {
+      "whatsapp": "6287762718933",
+      "email": "info@lovinadolphinwatching.com",
+      "address": "Lovina Beach, Kalibukbuk, Bali"
+    }
+  },
+  "appearance": {
+    "theme": "ocean-sunset",
+    "main_font": "font-poppins",
+    "body_font": "font-roboto"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Experience the Majestic Dawn of Lovina",
+      "subtitle": "Immerse yourself in a bespoke journey to witness the graceful dance of dolphins under the golden sunrise, curated with unparalleled hospitality.",
+      "cta_text": "Reserve Your Experience",
+      "bg_image": "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589366/Lovina-Dolphin_jjlu3b.png"
+    }
+  },
+  "siteName": "Lovina Dolphin Watching",
+  "hero": {
+    "title": "Explore the Beauty of Lovina",
+    "description": "Saksikan keajaiban lumba-lumba di laut utara Bali dengan pemandu lokal berpengalaman.",
+    "buttonText": "Pesan Sekarang"
+  },
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/lovinadolphinwatching",
+    "instagram": "https://www.instagram.com/lovinadolphinwatching",
+    "twitter": "https://twitter.com/lovinadolphin"
+  },
+  "intro": {
+    "title": "Discover The North Bali Sea & Embark On An Experience With Us While Spotting Dolphins At Sea Tickets Start From",
+    "description": "Hello and welcome to Lovinadolphinwatching.com.You will find complete travel and tour facilities, as well as friendly and pleasant service, here. We run the dolphin attractions at Lovina Beach in northern Bali. We offer dolphin watching tours, swimming tours with dolphins, snorkeling tours in Lovina, and fishing tours."
+  },
+
+   "contact":
+  {
+  "captainName": "Captain Ketut Suirta",
+  "captainImage": "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773589359/kaptenketut_dttfdw.jpg",
+  "address": "Pantai Lovina, Spice Beach Club, Near Pepito Market, Kaliasem, Kec. Banjar, Kabupaten Buleleng, Bali 81152",
+  "phone": "+62 877-6271-8933",
+  "email": "info@lovinadolphinwatching.com",
+  "socials": {
+    "facebook": "#",
+    "twitter": "#",
+    "youtube": "#",
+    "pinterest": "#"
+  },
+  "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.382881593079!2d115.02144949999999!3d-8.1641245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd19bcfaf61a51f%3A0x1e7f20e0a156e98e!2sLovina%20Dolphin%20Watching!5e0!3m2!1sid!2sid!4v1773589509149!5m2!1sid!2sid\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+  },
+
+  "features": [
+  {
+    "id": 1,
+    "title": "Experienced Boat Captain",
+    "description": "Captain Ketut is experienced in exploring the Lovina sea since he was young. Very friendly and ready to serve you.",
+    "iconId": "anchor"
+  },
+  {
+    "id": 2,
+    "title": "Amazing Trip",
+    "description": "Spot dolphins in their natural habitat starting at 06:00 AM. A 2-3 hour journey that will leave you amazed.",
+    "iconId": "compass"
+  },
+  {
+    "id": 3,
+    "title": "Safe Sailing Boat",
+    "description": "Our boats are comfortable and fully equipped with safety gear, ensuring a worry-free vacation for your family.",
+    "iconId": "shield"
+  },
+  {
+    "id": 4,
+    "title": "Free Pick Up*",
+    "description": "Complimentary pickup service for guests staying within the Lovina area (approx. 1000 meters range).",
+    "iconId": "mapPin"
+  }
+],
+"overview": {
+  "title": "Overview",
+  "description": "Experience the magic of Lovina's dolphins with us. Our tours offer a unique opportunity to witness these graceful creatures in their natural habitat. Whether you're an early riser eager to catch the sunrise or a nature enthusiast looking for an unforgettable adventure, our dolphin watching tours are perfect for you. Join us for an unforgettable experience that combines the beauty of nature with the thrill of discovery.", 
+  "bestTime": "April to October",
+  "note": "Assuming no extreme weather Warning from BMKG",
+  "image": "https://res.cloudinary.com/dv7z1c2xj/image/upload/v1773588846/LDW-4-768x543_o6r7pb.png"
+},
+"terms":
+{
+  "title": "Terms and Condition",
+  "steps": [
+    "Please place an order 1 day in advance via WhatsApp.",
+    "Meeting point is at Lovina Central (near Pepito Lovina). We will share the exact location via WhatsApp.",
+    "Proof of payment (BRI or WISE) must be sent after booking. Contact us for other payment options."
+  ],
+  "payment": {
+    "bank": {
+      "name": "BRI",
+      "accountName": "Ketut Suitra",
+      "accountNo": "788101003222535"
+    },
+    "wiseLink": "#"
+  }
+}
+}

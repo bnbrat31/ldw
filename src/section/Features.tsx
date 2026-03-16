@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Anchor, Compass, ShieldCheck, MapPin } from "lucide-react";
-import featuresData from "@/data/features.json";
+import featuresData from "@/data/settings.json";
 
 const iconMap: Record<string, React.ReactNode> = {
   anchor: <Anchor className="w-8 h-8 text-blue-500" />,
@@ -86,7 +86,7 @@ export default function Features() {
           viewport={{ once: true, margin: "-100px" }}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8"
         >
-          {featuresData.map((feature) => (
+          {featuresData.features.map((feature) => (
             <motion.div 
               key={feature.id} 
               variants={cardVariants}

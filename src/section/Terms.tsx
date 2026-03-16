@@ -1,10 +1,10 @@
-import termsData from "@/data/terms.json";
+
 import settings from "@/data/settings.json";
 import { ClipboardCheck, MapPin, Receipt, Wallet, Send } from "lucide-react";
 
 export default function Terms() {
-  const { brand } = settings;
-  const { bank } = termsData.payment;
+  const { terms } = settings;
+  
 
   // Icon mapping untuk langkah-langkah
   const stepIcons = [
@@ -29,11 +29,11 @@ export default function Terms() {
           <div className="lg:col-span-2">
             <h2 className="font-poppins text-3xl font-bold text-slate-900 mb-8 flex items-center gap-3">
               <Receipt className="text-blue-500" />
-              {termsData.title}
+              {terms.title}
             </h2>
             
             <div className="space-y-6">
-              {termsData.steps.map((step, index) => (
+              {terms.steps.map((step, index) => (
                 <div key={index} className="flex gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 transition-colors">
                   <div className="shrink-0 w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center font-bold">
                     {stepIcons[index]}
@@ -58,16 +58,16 @@ export default function Terms() {
               <div className="space-y-4 font-roboto relative z-10">
                 <div>
                   <p className="text-blue-100 text-xs uppercase tracking-widest font-bold">Bank Name</p>
-                  <p className="text-lg font-semibold">{bank.name}</p>
+                  <p className="text-lg font-semibold">{terms.payment.bank.name}</p>
                 </div>
                 <div>
                   <p className="text-blue-100 text-xs uppercase tracking-widest font-bold">Account Holder</p>
-                  <p className="text-lg font-semibold">{bank.accountName}</p>
+                  <p className="text-lg font-semibold">{terms.payment.bank.accountName}</p>
                 </div>
                 <div className="bg-white/10 p-4 rounded-xl backdrop-blur-sm border border-white/20">
                   <p className="text-blue-100 text-xs uppercase tracking-widest font-bold mb-1">Account Number</p>
                   <p className="text-xl font-mono font-bold tracking-wider leading-none">
-                    {bank.accountNo}
+                    {terms.payment.bank.accountNo}
                   </p>
                 </div>
               </div>
@@ -75,7 +75,7 @@ export default function Terms() {
 
             {/* WISE PAYMENT BUTTON */}
             <a 
-              href={termsData.payment.wiseLink}
+              href={terms.payment.wiseLink}
               className="group flex items-center justify-between bg-slate-900 text-white p-6 rounded-3xl hover:bg-slate-800 transition-all shadow-lg"
             >
               <div className="flex items-center gap-4">

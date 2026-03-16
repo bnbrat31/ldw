@@ -1,4 +1,4 @@
-import contactData from "@/data/contacts.json";
+import contactData from "@/data/settings.json";
 import { Phone, Mail, MapPin, Facebook, Twitter, Youtube, Scissors as Pinterest, Send } from "lucide-react";
 import Image from "next/image";
 
@@ -25,11 +25,11 @@ export default function Footer() {
                 
                 <div>
                     <Image 
-                      src={contactData.captainImage} 
-                      alt={contactData.captainName}
+                      src={contactData.contact.captainImage} 
+                      alt={contactData.contact.captainName}
                       width={300}
                       height={300} />
-                  <h3 className="font-poppins text-xl font-bold">{contactData.captainName}</h3>
+                  <h3 className="font-poppins text-xl font-bold">{contactData.contact.captainName}</h3>
                   <p className="text-blue-400 text-sm font-semibold uppercase tracking-widest">Main Coordinator</p>
                 </div>
               </div>
@@ -43,7 +43,7 @@ export default function Footer() {
                   <div>
                     <h4 className="text-xs text-slate-500 uppercase font-bold mb-1">Address</h4>
                     <p className="text-slate-300 text-sm leading-relaxed max-w-sm">
-                      {contactData.address}
+                      {contactData.contact.address}
                     </p>
                   </div>
                 </div>
@@ -54,7 +54,7 @@ export default function Footer() {
                   </div>
                   <div>
                     <h4 className="text-xs text-slate-500 uppercase font-bold mb-1">Call Us</h4>
-                    <p className="text-slate-300 text-lg font-bold">{contactData.phone}</p>
+                    <p className="text-slate-300 text-lg font-bold">{contactData.contact.phone}</p>
                   </div>
                 </div>
 
@@ -64,7 +64,7 @@ export default function Footer() {
                   </div>
                   <div>
                     <h4 className="text-xs text-slate-500 uppercase font-bold mb-1">Email Support</h4>
-                    <p className="text-slate-300 text-sm">{contactData.email}</p>
+                    <p className="text-slate-300 text-sm">{contactData.contact.email}</p>
                   </div>
                 </div>
               </div>
@@ -73,10 +73,10 @@ export default function Footer() {
             {/* SOCIAL MEDIA */}
             <div className="flex gap-4">
               {[
-                { icon: <Facebook size={20} />, link: contactData.socials.facebook },
-                { icon: <Twitter size={20} />, link: contactData.socials.twitter },
-                { icon: <Youtube size={20} />, link: contactData.socials.youtube },
-                { icon: <Pinterest size={20} />, link: contactData.socials.pinterest },
+                { icon: <Facebook size={20} />, link: contactData.contact.socials.facebook },
+                { icon: <Twitter size={20} />, link: contactData.contact.socials.twitter },
+                { icon: <Youtube size={20} />, link: contactData.contact.socials.youtube },
+                { icon: <Pinterest size={20} />, link: contactData.contact.socials.pinterest },
               ].map((soc, i) => (
                 <a key={i} href={soc.link} className="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center hover:bg-orange-500 hover:-translate-y-1 transition-all duration-300">
                   {soc.icon}
@@ -88,7 +88,7 @@ export default function Footer() {
           {/* KOLOM KANAN: GOOGLE MAPS */}
           <div className="relative h-[500px] lg:h-full min-h-[450px] rounded-[2rem] overflow-hidden border-8 border-slate-800 shadow-2xl">
             <iframe 
-              src={contactData.mapUrl}
+              src={contactData.contact.mapUrl}
               width="100%" 
               height="100%" 
               style={{ border: 0 }} 
@@ -103,7 +103,7 @@ export default function Footer() {
         {/* BOTTOM BAR */}
         <div className="mt-24 pt-8 border-t border-slate-800 flex flex-col md:row justify-between items-center gap-4">
           <p className="text-slate-500 text-xs font-roboto">
-            © 2026 {contactData.captainName}. All Rights Reserved.
+            © 2026 {contactData.contact.captainName}. All Rights Reserved.
           </p>
           <div className="flex gap-6 text-slate-500 text-xs font-bold uppercase tracking-widest">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

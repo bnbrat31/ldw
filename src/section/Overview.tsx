@@ -1,5 +1,5 @@
 import Image from "next/image";
-import overviewData from "@/data/overview.json";
+import overviewData from "@/data/settings.json";
 import { Clock, CalendarDays, Info } from "lucide-react";
 
 export default function Overview() {
@@ -17,7 +17,7 @@ export default function Overview() {
               {/* Gunakan placeholder jika gambar belum ada */}
               <div className="aspect-[4/3] bg-blue-500 flex items-center justify-center text-white">
                 <Image 
-                  src={overviewData.image} 
+                  src={overviewData.overview.image} 
                   alt="Dolphin Overview" 
                   className="object-cover w-full h-full"
                   width={600}
@@ -33,12 +33,12 @@ export default function Overview() {
           <div className="w-full lg:w-1/2">
             <h2 className="font-poppins text-3xl md:text-4xl font-bold text-slate-900 mb-8 flex items-center gap-4">
               
-              {overviewData.title}
+              {overviewData.overview.title}
             </h2>
 
             <div className="space-y-6">
               <p className="font-roboto text-slate-600 text-lg leading-relaxed italic">
-                "{overviewData.content}"
+                "{overviewData.overview.description}"
               </p>
 
               {/* CARD INFO UNTUK HIGHLIGHT DATA */}
@@ -49,7 +49,7 @@ export default function Overview() {
                   </div>
                   <div>
                     <h4 className="font-poppins font-bold text-slate-900 text-sm">Best Months</h4>
-                    <p className="font-roboto text-slate-600 text-sm">{overviewData.bestTime}</p>
+                    <p className="font-roboto text-slate-600 text-sm">{overviewData.overview.bestTime}</p>
                   </div>
                 </div>
 
@@ -68,7 +68,7 @@ export default function Overview() {
               <div className="mt-8 flex items-center gap-3 bg-slate-200/50 p-4 rounded-xl border-l-4 border-slate-400">
                 <Info size={20} className="text-slate-600 shrink-0" />
                 <p className="font-roboto text-xs text-slate-500 uppercase tracking-wider font-semibold italic">
-                  Note: {overviewData.note}
+                  Note: {overviewData.overview.note}
                 </p>
               </div>
             </div>

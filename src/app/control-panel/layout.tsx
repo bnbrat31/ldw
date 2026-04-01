@@ -15,6 +15,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     { name: "General Settings", icon: Layout, href: "/control-panel" },
     { name: "Tour Packages", icon: Package, href: "/control-panel/packages" },
     { name: "Testimonials", icon: MessageSquare, href: "/control-panel/testimonials" },
+    { name: "Gallery", icon: MessageSquare, href: "/control-panel/gallery" },
   ];
 
   const SidebarContent = () => (

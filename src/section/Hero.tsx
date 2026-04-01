@@ -1,9 +1,24 @@
+"use client";
+
 import Image from "next/image";
 import settings from "@/data/settings.json";
+import { trackLead } from "@/lib/track";
 
 export default function HeroSection() {
   const { hero, } = settings.homepage;
   const { brand } = settings;
+
+  const handleHerButton = () => {
+  // Ambil nomor dari settings
+  const waNumber = settings.brand.contact.whatsapp; 
+  
+  // Kirim tracking
+  trackLead("Hero: Hero CTA Clicked");
+
+  // Redirect ke WhatsApp
+  const message = encodeURIComponent("Hi Captain Ketut, I'm contacting you from the website.");
+  window.open(`https://wa.me/${waNumber}?text=${message}`, "_blank");
+};
 
   return (
 
@@ -38,12 +53,13 @@ export default function HeroSection() {
     </p>
     
     <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
-      <a 
-        href={`https://wa.me/${brand.contact.whatsapp}`}
+      <button 
+        onClick={handleHerButton}
+        
         className="w-full sm:w-auto font-poppins bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-10 rounded-full transition-all shadow-xl shadow-orange-900/20 transform hover:-translate-y-1 active:scale-95 text-center"
       >
         {hero.cta_text}
-      </a>
+      </button>
       
       {/* Tombol Sekunder yang Transparan (Luxury Touch) */}
       <button className="w-full sm:w-auto font-poppins border-2 border-white/60 hover:border-white hover:bg-white/10 text-white font-bold py-4 px-10 rounded-full transition-all backdrop-blur-sm">

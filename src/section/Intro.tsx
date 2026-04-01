@@ -3,6 +3,7 @@
 import settings from "@/data/settings.json";
 import { MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { trackLead } from "@/lib/track";
 
 export default function IntroSection() {
   const { brand } = settings;
@@ -27,6 +28,17 @@ export default function IntroSection() {
       transition: { duration: 0.6, ease: "easeOut" as const },
     },
   };
+  const handleIntroButton = () => {
+  // Ambil nomor dari settings
+  const waNumber = settings.brand.contact.whatsapp; 
+  
+  // Kirim tracking
+  trackLead("Intro: Contact Us Clicked");
+
+  // Redirect ke WhatsApp
+  const message = encodeURIComponent("Hi Captain Ketut, I'm contacting you from the website.");
+  window.open(`https://wa.me/${waNumber}?text=${message}`, "_blank");
+};
 
   return (
     <section className="relative bg-white pt-24 pb-28 px-6 overflow-hidden">
@@ -75,13 +87,13 @@ export default function IntroSection() {
 
         {/* BOOK NOW BUTTON */}
         <motion.div variants={itemVariants}>
-          <a
-            href={`https://api.whatsapp.com/send?phone=${brand.contact.whatsapp}&text=Hi, I want more info about Dolphin Tour at Lovina.`}
+          <button
+            onClick={handleIntroButton}
             className="group flex items-center gap-3 bg-orange-500 hover:bg-orange-600 text-white font-poppins font-bold py-4.5 px-14 rounded-2xl transition-all shadow-xl shadow-orange-200 active:scale-95"
           >
             <MessageCircle className="w-6 h-6 group-hover:rotate-12 transition-transform" />
             <span className="text-lg">Book Now</span>
-          </a>
+          </button>
         </motion.div>
       </motion.div>
     </section>

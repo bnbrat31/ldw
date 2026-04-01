@@ -2,10 +2,21 @@
 
 import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
+import settings from "@/data/settings.json";
+import { trackLead } from "@/lib/track";
 
 export default function WhatsAppFAB() {
-  const whatsappUrl = "https://wa.me/6287762718933?text=Hi%20Captain%20Ketut,%20I%27m%20interested%20in%20the%20Swimming%20With%20Dolphin%20package.";
+  const handleWhatsAppClick = () => {
+  // Ambil nomor dari settings
+  const waNumber = settings.brand.contact.whatsapp; 
+  
+  // Kirim tracking
+  trackLead("FAB: Floating Button Clicked");
 
+  // Redirect ke WhatsApp
+  const message = encodeURIComponent("Hi Captain Ketut, I'm contacting you from the website.");
+  window.open(`https://wa.me/${waNumber}?text=${message}`, "_blank");
+};
   return (
     <div className="fixed bottom-8 right-8 z-[100] flex flex-col items-end gap-4">
       {/* Tooltip Label (Opsional) */}
@@ -21,9 +32,9 @@ export default function WhatsAppFAB() {
       </motion.div>
 
       {/* Main Button */}
-      <motion.a
-        href={whatsappUrl}
-        target="_blank"
+      <motion.button
+        onClick={handleWhatsAppClick}
+        
         rel="noopener noreferrer"
         initial={{ scale: 0 }}
         animate={{ scale: 1 }}
@@ -43,7 +54,7 @@ export default function WhatsAppFAB() {
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
           <span className="relative inline-flex rounded-full h-5 w-5 bg-orange-500 border-2 border-white"></span>
         </span>
-      </motion.a>
+      </motion.button>
     </div>
   );
 }

@@ -5,10 +5,24 @@ import Link from "next/link";
 import { Menu, X, MessageCircle } from "lucide-react";
 import settings from "@/data/settings.json";
 import Image from "next/image";
+import { trackLead } from "@/lib/track";
+
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { brand } = settings;
+
+ const handleNavbarContact = () => {
+  // Ambil nomor dari settings
+  const waNumber = settings.brand.contact.whatsapp; 
+  
+  // Kirim tracking
+  trackLead("Navbar: Contact Us Clicked");
+
+  // Redirect ke WhatsApp
+  const message = encodeURIComponent("Hi Captain Ketut, I'm contacting you from the website.");
+  window.open(`https://wa.me/${waNumber}?text=${message}`, "_blank");
+};
 
   return (
     <nav className="fixed w-full z-50 bg-white backdrop-blur-md shadow-sm border-b border-slate-100">
@@ -25,6 +39,7 @@ export default function Navbar() {
                  width={100} 
                  height={100} 
                  className="object-contain"
+                 priority
                   />
             </div>
             <span className="font-poppins  text-slate-900 text-lg md:text-xl tracking-tight">
@@ -37,14 +52,15 @@ export default function Navbar() {
             <Link href="/" className="font-roboto text-slate-600 hover:text-blue-500 transition">Home</Link>
             <Link href="/about" className="font-roboto text-slate-600 hover:text-blue-500 transition">About</Link>
             <Link href="/packages" className="font-roboto text-slate-600 hover:text-blue-500 transition">Packages</Link>
+            <Link href="/gallery" className="font-roboto text-slate-600 hover:text-blue-500 transition">Gallery</Link>
             
-            <a 
-              href={`https://wa.me/${brand.contact.whatsapp}`}
-              className="font-poppins bg-blue-500 hover:bg-blue-600 text-white px-5 py-2.5 rounded-full flex items-center gap-2 transition shadow-md"
+            <button
+              onClick={handleNavbarContact}
+              className="font-poppins bg-blue-500 hover:bg-blue-600 text-white px-5 py-2.5 rounded-full flex items-center gap-2 transition shadow-md" 
             >
               <MessageCircle size={18} />
               <span>Contact</span>
-            </a>
+            </button>
           </div>
 
           {/* MOBILE MENU BUTTON */}
